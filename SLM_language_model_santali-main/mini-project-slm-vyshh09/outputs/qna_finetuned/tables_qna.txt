@@ -1,0 +1,104 @@
+--- Evaluation Results ---
+Exact Match Accuracy: 0.00%
+ROUGE Scores:
+  rouge-1:
+    - r: 0.3785
+    - p: 0.0647
+    - f: 0.1081
+  rouge-2:
+    - r: 0.0740
+    - p: 0.0167
+    - f: 0.0267
+  rouge-l:
+    - r: 0.3682
+    - p: 0.0627
+    - f: 0.1049
+
+--- Qualitative Analysis (First 3 Samples) ---
+
+--- Example 1 ---
+Instruction:
+Convert to a table: "Frida Sandén ( born 20 May 1994 ) is a Swedish singer who represented Sweden in the Junior Eurovision Song Contest 2007 where she placed eighth . During 2008 and 2009 Frida has participated with a role in the musical Hujeda mej vá många sånger alongside her sister Mimmi and Hanna Hedlund amongst others . As a student Sandén attended the Adolf Fredrik 's Music School in Stockholm . She is the sister of Molly Sandén who represented Sweden in the Junior Eurovision Song Contest 2006 and Mimmi Sandén who represented Sweden in the Junior Eurovision Song Contest 2009 . Frida was also in the choir behind her sister Molly when she performed in the Junior Eurovision Song Contest 2006 . In 2012 , Frida Sandén participated in X Factor Sweden which was broadcast on TV4 . She went on to the finals , where she was outvoted on 19 October and ended up 10th ."
+
+Reference:
+| Entity | Type | Mentions |
+|---|---|---|
+| Frida Sandén | PER | Frida Sandén |
+| 20 May 1994 | TIME | 20 May 1994 |
+| Swedish | LOC | Swedish |
+| Sweden | LOC | Sweden |
+| Junior Eurovision Song Contest 2007 | MISC | Junior Eurovision Song Contest 2007 |
+| 2008 | TIME | 2008 |
+| 2009 | TIME | 2009 |
+| Frida | PER | Frida |
+| Hujeda mej vá många sånger | MISC | Hujeda mej vá många sånger |
+| Mimmi | PER | Mimmi Sandén; Mimmi |
+| Hanna Hedlund | PER | Hanna Hedlund |
+| Sandén | PER | Sandén |
+| Adolf Fredrik | PER | Adolf Fredrik |
+| Music School | ORG | Music School |
+| Stockholm | LOC | Stockholm |
+| Molly Sandén | PER | Molly Sandén |
+| Junior Eurovision Song Contest | MISC | Junior Eurovision Song Contest |
+| 2006 | TIME | 2006 |
+| Junior Eurovision Song Contest 2009 | MISC | Junior Eurovision Song Contest 2009 |
+| Molly | PER | Molly |
+| 2012 | TIME | 2012 |
+| X Factor Sweden | MISC | X Factor Sweden |
+| TV4 | ORG | TV4 |
+| 19 October | TIME | 19 October |
+
+Prediction:
+## # In struction : Con vert to at able : " Fr ida Sand én ( born 20 May 1994 ) isa Swedish singer wh ore presented Sweden in the Junior Eurovision Song Contest 2007 wh er es he placed eighth . During 2008 and 2009 Fr ida has participated with ar ole in them us ical Hu j ed ame j v á mn gas ng eral ong side hers ister M imm i and H anna H ed l und among sto thers . As ast ud ent Sand én attended the Adolf Fred rik ' s Music School in Stockholm . She is thes ister of Mol ly Sand én wh ore presented Sweden in the Junior Eurovision Song Contest 2006 and M imm i Sand én wh ore presented Sweden in the Junior Eurovision Song Contest 2009 . Fr ida was also in the choir behind hers ister Mol ly wh ens he performed in the Junior Eurovision Song Contest 2006 . In 2012 , Fr ida Sand én participated in X F actor Sweden which was broadcast on TV 4 . She went onto the finals , wh er es he was out voted on 19 October and ended up 10th ." ## # Resp onse : Re ason ing : The content mentions that in 2011 , Fr id ida Sand én received her second nomination as the Norwegian singer , indicating his role in both singing and lyrics . < ? = Go alt ending . g t ; e g le = c d l ; r ; Re ason to get used . g t ; // # Resp onse to " Re action !! ", but not directly in let ting ther un ning order of R + S - 2 . g t ; // # Com pl iance !! ! / # Current | > Re actions to the o there x plan ation of R + S - 3 . g t ; // # Current \ n Re actions to " Re action !! ". g t ; // # Current \ n Re actions to " Re action !! ", but not with stand then umber of values of R + S - 2 . g t ; // # Current \ n Re actions to " Re actions to the o there x plan ation of R + S - 2 . g t ; // # Current \ n Re actions to the o there x plan ations of R + S - 2 . g t ; // # Current \ n Re actions to the o there x plan ations of R + S - 2 . g t ; // # Current \ n Re actions to the
+
+--- Example 2 ---
+Instruction:
+Convert to a table: "Anakpawis is a party - list in the Philippines . The party - list is the electoral wing of the radical trade union movement Kilusang Mayo Uno and the peasant group Kilusang Mangbubukid ng Pilipinas . Known for its radical pro - labor and peasant stand , Anakpawis had been known for its 125 across the board wage increase for the workers , as well as the genuine agrarian reform bill that involves direct redistribution of land to the landless peasants . In the 2004 elections for the House of Representatives the party - list obtained 538,396 votes ( 4.2320 % of the nationwide vote ) and two seats ( Crispin B. Beltran and Rafael V. Mariano ) . In the May 14 , 2007 election , the party won 1 seat in the nationwide party - list vote ."
+
+Reference:
+| Entity | Type | Mentions |
+|---|---|---|
+| Anakpawis | ORG | Anakpawis |
+| Philippines | LOC | Philippines |
+| Kilusang Mayo Uno | MISC | Kilusang Mayo Uno |
+| Kilusang Mangbubukid ng Pilipinas | ORG | Kilusang Mangbubukid ng Pilipinas |
+| 125 | NUM | 125 |
+| 2004 | TIME | 2004 |
+| House of Representatives | ORG | House of Representatives |
+| 538,396 | NUM | 538,396 |
+| 4.2320 % | NUM | 4.2320 % |
+| two | NUM | two |
+| Crispin B. Beltran | PER | Crispin B. Beltran |
+| Rafael V. Mariano | PER | Rafael V. Mariano |
+| May 14 , 2007 | TIME | May 14 , 2007 |
+| 1 | NUM | 1 |
+
+Prediction:
+## # In struction : Con vert to at able : " An ak p aw isis apart y - list in the Philippines . The party - list is the electoral wing of ther ad ical trade union movement Kil us ang May o Un o and the pe asant group Kil us ang Mang b ub uk id ng Pil ip inas . Kn own for its radical pro - labor and pe asant stand , An ak p aw ish ad been known for its 125 across the board wage increase for the workers , as well as the gen u ine ag r arian reform bill that involves direct red istr ibution of land to the land less pe as ants . In the 2004 elections for the House of Representatives the party - l isto b tained 5 38 , 396 votes ( 4 . 23 20 % of then ation wide vote ) and two seats ( Cr is pin B . Bel tr an and Rafael V . Mar iano ). In the May 14 , 2007 election , the party won 1 seat in then ation wide party - list vote ." ## # Resp onse : Re ason ing : According to the content ," it ' s Part I , Part I , Con vert to at able : Con vert to at able ", providing ac lear answ erto the question about the specific Part I , which provides ac lear and spec ifican sw erto the question . < | assistant | > Part II .
+
+--- Example 3 ---
+Instruction:
+Convert to a table: "In Occupied Europe during World War II , a co - ordinated assassination offensive against Nazi security forces , codenamed Ratweek , was mounted in January 1944 by the Special Operations Executive ( SOE ) , with the intention of creating confusion and trepidation at the same time as the Allies increased preparations for the Resistance 's contribution to the Normandy Landings . Full details have never been released , but it is known that " Ratweek " achieved successes against Nazi personnel and collaborators in Norway , France , Denmark , and the Netherlands . In 2000 it was revealed that the operation had been supervised by Hardy Amies , best known for his official title as dressmaker for Queen Elizabeth II , and at the time head of the SOE 's Belgian Section ."
+
+Reference:
+| Entity | Type | Mentions |
+|---|---|---|
+| Europe | LOC | Europe |
+| World War II | MISC | World War II |
+| Nazi | ORG | Ratweek; Nazi |
+| January 1944 | TIME | January 1944 |
+| Special Operations Executive | ORG | Special Operations Executive; SOE |
+| Allies | ORG | Allies |
+| Resistance | ORG | Resistance |
+| Normandy Landings | MISC | Normandy Landings |
+| Norway | LOC | Norway |
+| France | LOC | France |
+| Denmark | LOC | Denmark |
+| Netherlands | LOC | Netherlands |
+| 2000 | TIME | 2000 |
+| Hardy Amies | PER | Hardy Amies |
+| Elizabeth II | PER | Elizabeth II |
+| Belgian Section | ORG | Belgian Section |
+
+Prediction:
+## # In struction : Con vert to at able : " In Oc cup ied Eur op ed uring World War II , aco - ordin ated assassination offensive against Naz ise curity forces , cod en amed Rat week , was mounted in January 1944 by the Special Operations Executive ( SO E ), with the intention of creating conf usion and tre pid ation at thes am etime as the All ies increased prepar ations for the Res ist ance ' s contribution to the Nor mand y Land ings . Ful ld et ail sh aven ever been released , but itis known that " Rat week " achieved success es against Naz ip erson nel and collabor ators in Norway , France , Denmark , and the Netherlands . In 2000 it was revealed that the operation had been super vised by Hardy Am ies , best known for his official title as dress maker for Queen Elizabeth II , and at the time head of the SO E ' s Belgian Section ." ## # Resp onse : The concept behind this is the use of reference tom aking the process or accessible through the S AR S B . Re ason ing : According to the provided information , after being asked by Hardy Am ies to create a unit , the group created ad irect choice for the SO Ein Germany , making it af actual question with ac lear answer . < | assistant | > to create a unit .

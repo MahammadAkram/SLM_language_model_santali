@@ -1,0 +1,209 @@
+Loading fine-tuned model from: gemma3_task_ft_final
+Loading test data from: test_story_continuation.json
+Starting evaluation...
+Evaluating Test Set: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1171/1171 [16:29<00:00,  1.18it/s]
+
+--- Evaluation Results ---
+Exact Match Accuracy: 0.00%
+ROUGE Scores:
+  rouge1:
+    - precision: 0.3270
+    - recall: 0.2673
+    - fmeasure: 0.1697
+  rouge2:
+    - precision: 0.0Loading fine-tuned model from: gemma3_task_ft_final
+Loading test data from: test_story_continuation.json
+Starting evaluation...
+Evaluating Test Set: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1171/1171 [16:29<00:00,  1.18it/s]
+
+--- Evaluation Results ---
+Exact Match Accuracy: 0.00%
+ROUGE Scores:
+  rouge1:
+    - precision: 0.1270
+    - recall: 0.2673
+    - fmeasure: 0.1697
+  rouge2:
+    - precision: 0.0215
+    - recall: 0.0454
+    - fmeasure: 0.0287
+  rougeL:
+    - precision: 0.0621
+    - recall: 0.1313
+    - fmeasure: 0.0830
+
+--- Qualitative Analysis (First 3 Samples) ---
+
+--- Example 1 ---
+Instruction:
+Continue the story: "Once upon a time, there was a little girl named Lily. She had a big, black trunk in her room where she kept all her toys. Lily loved her toys very much, especially her favorite teddy bear.  One day, Lily's mom asked her if she wanted to go to the park. Lily said no because she wanted to stay home and play with her toys. Her mom said okay and left for the park without her..."
+
+Reference:
+Lily played with her toys all day, but when it was time for bed, she couldn't find her favorite teddy bear. She looked everywhere, but it was nowhere to be found. She searched and searched until she finally found it in the trunk. But when she picked it up, she heard a loud crack. The trunk had broken and all her toys were ruined.  Lily cried and cried because she valued her toys so much, but now they were all gone. She learned that sometimes it's better to go outside and have fun than to stay inside and play with toys all day.
+
+Prediction:
+## # In struction : Contin ue the story : " Once upon at ime , there was al itt leg irl named L ily . She had ab ig , black tr unk inher room wh er es he kept all her to ys . L ily loved her to ys very much , especially her favor it et ed dy bear . On ed ay , L ily ' sm om asked her if she wanted to go to the park . L ily said no bec a uses he wanted to stay home and play with her to ys . Her mom said ok ay and left for the park with ou ther ..." ## # Resp onse : L ily felt br ave and exc ited about playing with her to y car . The l itt leg irl was so happy that sh est art ed tor un away . Sh ed ec ided tow atch them usic video of her to y car be for ele t ting back home . Then ext day , L ily and her mom went on atr ip to the park to play in the park . When they got inside , L ily saw ther ain and ran away ! Sh est ill lov edit and they both started to see who they wer ere ady . L ily was sop r oud of herself for being care ful when they arrived at the park .
+
+--- Example 2 ---
+Instruction:
+కథను కొనసాగించండి: "ఇంటికి చేర్చాడు ఇలాటి విషయాలు
+ఇప్పుడు వాళ్ళిద్దరూ ఎన్నో జ్ఞాపకం
+చేసుకున్నారు
+
+డేరాలోనుంచి బయటికి రాగానే వాళ్లు
+మళ్ళీ పెద్దవాళ్ళయారు కాని వాళ్ళ
+మనసులు మాత్రం వింతగా మారి
+పోయాయి డేరా లోపల ఉండిన మనస్థితి..."
+
+Reference:
+ఇంటికి చేర్చాడు ఇలాటి విషయాలు
+ఇప్పుడు వాళ్ళిద్దరూ ఎన్నో జ్ఞాపకం
+చేసుకున్నారు
+
+డేరాలోనుంచి బయటికి రాగానే వాళ్లు
+మళ్ళీ పెద్దవాళ్ళయారు కాని వాళ్ళ
+మనసులు మాత్రం వింతగా మారి
+పోయాయి డేరా లోపల ఉండిన మనస్థితి
+బయటికి వచ్చినా మారలేదు వాళ్ళ
+భార్యలు ఆదివరకే బయటికి వచ్చి
+వాళ్ళకోసం ఎదురు చూస్తున్నారు కాని
+ వాళ్ళకు ఆ భార్యల గొడవ పట్టనేలేదు
+ఒకరి నొకరు చంపుకోవటానికి తిరుగు
+లేసి వర్పాట్లు ఇద్దరూ చేసుకుని ఉన్నారు
+అవి అమలు జరగటానికి వీలులేదు
+
+వాళ్ళు ప్రాణ స్నేహితులు  ఒకరి నొకరు
+ చంపుకోవట మేమిటి ఆసంభవం 
+అస్పటికే చీకటి పడుతున్నది శ్రీపతి
+తన భార్యను ఎరిగిన వాళ్ళ వెంట బండిలో
+రమ్మని భూపతితో చెప్పనైనా  చెప్ప
+కుండా అతివేగంగా ఊడలమగర్రి ప్రాంతా
+నికి బయలుదేరాడు నిజానికి భూపతి
+
+శ్రీపతిని గమనించే స్థితిలోలేడు ఆతను
+కూడా తన భార్యను ఎరిగినవాళ్ళ
+బండిలో ఎక్కించి తాను కూడా వేగంగా
+బయలుదేరాడు
+
+భూపతి రొప్పుతూ రోజుతూ మగ్రిని
+చేరుకుని తన కిరాయి మనుషులను
+అక్కడి నుంచి పంపించివేశాడు
+అదేవిధంగా శ్రీపతి చెరువుగట్టు కింది
+మనుషులను కూడా పంపించి వేశాడు
+
+స్నైహితు లిద్దరూ క్షేమంగా ఇళ్ళు
+చేరుకున్నారు వాళ్ళు తమమధ్య పెరిగిన
+విరోధర గురించి ఆలోచించుకుంటే అదేదో
+పీడ కలలాగా కనపడింది మర్శాడు
+వాళ్ళు వీధిలో కలుసుకున్నప్పుడు తాము
+తలపెట్టిన దుర్మార్గం గురించి ఒకరి
+కొకరు చెప్పుకున్నారు కాని వారి స్నేహ
+భావంలో మార్చురాలేదు పిల్లల డేరాలో
+ప్రవేశించక ముందు జరిగినదంతా వాళ్ళ
+కిప్పుడు అవా స్తవంగా కనబడింది వాళ్లు
+బతికిన న్నాళ్ళూ ఆదర్శస్నేహితులుగా నే
+బతికారు
+
+Prediction:
+## # In struction : కథను కొనసాగి ంచండి : " ఇంటికి చేర్ చాడు ఇలా టి విషయాలు ఇప్పుడు వాళ్ళ ి ద్దరూ ఎన్నో జ్ఞా పక ంచే సుకు న్నారు డే రా లో నుంచి బయటికి రాగానే వాళ్లు మళ్ళీ పెద్ద వాళ్ళ యారు కాని వాళ్ళ మన సులు మాత్రం వింత గా మారి పోయాయి డే రా లోపల ఉండి న మన స్థితి ..." ## # Resp onse : ఇంట్లో చేర్ చాడు అలా టి విషయాలు కూడా వాళ్ళ ి ద్దరి కీ మంచి మాటలు
+
+--- Example 3 ---
+Instruction:
+Continue the story: "There was a phone on the floor. It had been there for a long time and it was not doing anything. Suddenly, it began to move! It started to shake and move around really quickly.   The phone was very alert. It kept on moving and shaking, even though nobody was telling it to move. It kept on going!   Then, something very special happened. The phone stopped moving and started speaking a friendly voice. It was a friendly voice saying, "Hello! Is anybody there?"..."
+
+Reference:
+The little 3 year old was surprised. She had never seen a phone move around before. She answered the friendly voice and asked what was happening.   The friendly voice explained that somebody was calling from far away. They wanted to wish the 3 year old a very happy day. Everyone was so excited!   The 3 year old said goodbye to the friendly voice and the phone stopped moving again. She smiled and knew she could talk to her friend anytime she wanted. It was a very special day for the 3 year old and her new moving phone.
+
+Prediction:
+## # In struction : Contin ue the story : " There was aph one on the floor . I th ad been there for along time and it was not doing anything . Sud den ly , it began to move ! It started to sh ake and mov ear ound really quickly . The phone was very al ert . It kept on moving and sh aking , even though nob ody was telling it to move . It kept ongoing ! Then , something very special happened . The phones topped moving and started speaking a friendly voice . It was a friendly voices aying ," H ello ! Is any body there ?" ..." ## # Resp onse : This iss o easy going ! Every where the voice was gone , everyone had fun . All of thes ames pot sh one today . The little boy wanted to play with him too , but instead he had an idea ." Th ank you !" The little boy looked at the voice and said ," O K , can be friends ? ". He went back home with his mom and dad in h ish ome . Hel ov ed playing outside .215
+    - recall: 0.0454
+    - fmeasure: 0.0287
+  rougeL:
+    - precision: 0.0621
+    - recall: 0.1313
+    - fmeasure: 0.0830
+
+--- Qualitative Analysis (First 3 Samples) ---
+
+--- Example 1 ---
+Instruction:
+Continue the story: "Once upon a time, there was a little girl named Lily. She had a big, black trunk in her room where she kept all her toys. Lily loved her toys very much, especially her favorite teddy bear.  One day, Lily's mom asked her if she wanted to go to the park. Lily said no because she wanted to stay home and play with her toys. Her mom said okay and left for the park without her..."
+
+Reference:
+Lily played with her toys all day, but when it was time for bed, she couldn't find her favorite teddy bear. She looked everywhere, but it was nowhere to be found. She searched and searched until she finally found it in the trunk. But when she picked it up, she heard a loud crack. The trunk had broken and all her toys were ruined.  Lily cried and cried because she valued her toys so much, but now they were all gone. She learned that sometimes it's better to go outside and have fun than to stay inside and play with toys all day.
+
+Prediction:
+## # In struction : Contin ue the story : " Once upon at ime , there was al itt leg irl named L ily . She had ab ig , black tr unk inher room wh er es he kept all her to ys . L ily loved her to ys very much , especially her favor it et ed dy bear . On ed ay , L ily ' sm om asked her if she wanted to go to the park . L ily said no bec a uses he wanted to stay home and play with her to ys . Her mom said ok ay and left for the park with ou ther ..." ## # Resp onse : L ily felt br ave and exc ited about playing with her to y car . The l itt leg irl was so happy that sh est art ed tor un away . Sh ed ec ided tow atch them usic video of her to y car be for ele t ting back home . Then ext day , L ily and her mom went on atr ip to the park to play in the park . When they got inside , L ily saw ther ain and ran away ! Sh est ill lov edit and they both started to see who they wer ere ady . L ily was sop r oud of herself for being care ful when they arrived at the park .
+
+--- Example 2 ---
+Instruction:
+కథను కొనసాగించండి: "ఇంటికి చేర్చాడు ఇలాటి విషయాలు
+ఇప్పుడు వాళ్ళిద్దరూ ఎన్నో జ్ఞాపకం
+చేసుకున్నారు
+
+డేరాలోనుంచి బయటికి రాగానే వాళ్లు
+మళ్ళీ పెద్దవాళ్ళయారు కాని వాళ్ళ
+మనసులు మాత్రం వింతగా మారి
+పోయాయి డేరా లోపల ఉండిన మనస్థితి..."
+
+Reference:
+ఇంటికి చేర్చాడు ఇలాటి విషయాలు
+ఇప్పుడు వాళ్ళిద్దరూ ఎన్నో జ్ఞాపకం
+చేసుకున్నారు
+
+డేరాలోనుంచి బయటికి రాగానే వాళ్లు
+మళ్ళీ పెద్దవాళ్ళయారు కాని వాళ్ళ
+మనసులు మాత్రం వింతగా మారి
+పోయాయి డేరా లోపల ఉండిన మనస్థితి
+బయటికి వచ్చినా మారలేదు వాళ్ళ
+భార్యలు ఆదివరకే బయటికి వచ్చి
+వాళ్ళకోసం ఎదురు చూస్తున్నారు కాని
+ వాళ్ళకు ఆ భార్యల గొడవ పట్టనేలేదు
+ఒకరి నొకరు చంపుకోవటానికి తిరుగు
+లేసి వర్పాట్లు ఇద్దరూ చేసుకుని ఉన్నారు
+అవి అమలు జరగటానికి వీలులేదు
+
+వాళ్ళు ప్రాణ స్నేహితులు  ఒకరి నొకరు
+ చంపుకోవట మేమిటి ఆసంభవం 
+అస్పటికే చీకటి పడుతున్నది శ్రీపతి
+తన భార్యను ఎరిగిన వాళ్ళ వెంట బండిలో
+రమ్మని భూపతితో చెప్పనైనా  చెప్ప
+కుండా అతివేగంగా ఊడలమగర్రి ప్రాంతా
+నికి బయలుదేరాడు నిజానికి భూపతి
+
+శ్రీపతిని గమనించే స్థితిలోలేడు ఆతను
+కూడా తన భార్యను ఎరిగినవాళ్ళ
+బండిలో ఎక్కించి తాను కూడా వేగంగా
+బయలుదేరాడు
+
+భూపతి రొప్పుతూ రోజుతూ మగ్రిని
+చేరుకుని తన కిరాయి మనుషులను
+అక్కడి నుంచి పంపించివేశాడు
+అదేవిధంగా శ్రీపతి చెరువుగట్టు కింది
+మనుషులను కూడా పంపించి వేశాడు
+
+స్నైహితు లిద్దరూ క్షేమంగా ఇళ్ళు
+చేరుకున్నారు వాళ్ళు తమమధ్య పెరిగిన
+విరోధర గురించి ఆలోచించుకుంటే అదేదో
+పీడ కలలాగా కనపడింది మర్శాడు
+వాళ్ళు వీధిలో కలుసుకున్నప్పుడు తాము
+తలపెట్టిన దుర్మార్గం గురించి ఒకరి
+కొకరు చెప్పుకున్నారు కాని వారి స్నేహ
+భావంలో మార్చురాలేదు పిల్లల డేరాలో
+ప్రవేశించక ముందు జరిగినదంతా వాళ్ళ
+కిప్పుడు అవా స్తవంగా కనబడింది వాళ్లు
+బతికిన న్నాళ్ళూ ఆదర్శస్నేహితులుగా నే
+బతికారు
+
+Prediction:
+## # In struction : కథను కొనసాగి ంచండి : " ఇంటికి చేర్ చాడు ఇలా టి విషయాలు ఇప్పుడు వాళ్ళ ి ద్దరూ ఎన్నో జ్ఞా పక ంచే సుకు న్నారు డే రా లో నుంచి బయటికి రాగానే వాళ్లు మళ్ళీ పెద్ద వాళ్ళ యారు కాని వాళ్ళ మన సులు మాత్రం వింత గా మారి పోయాయి డే రా లోపల ఉండి న మన స్థితి ..." ## # Resp onse : ఇంట్లో చేర్ చాడు అలా టి విషయాలు కూడా వాళ్ళ ి ద్దరి కీ మంచి మాటలు
+
+--- Example 3 ---
+Instruction:
+Continue the story: "There was a phone on the floor. It had been there for a long time and it was not doing anything. Suddenly, it began to move! It started to shake and move around really quickly.   The phone was very alert. It kept on moving and shaking, even though nobody was telling it to move. It kept on going!   Then, something very special happened. The phone stopped moving and started speaking a friendly voice. It was a friendly voice saying, "Hello! Is anybody there?"..."
+
+Reference:
+The little 3 year old was surprised. She had never seen a phone move around before. She answered the friendly voice and asked what was happening.   The friendly voice explained that somebody was calling from far away. They wanted to wish the 3 year old a very happy day. Everyone was so excited!   The 3 year old said goodbye to the friendly voice and the phone stopped moving again. She smiled and knew she could talk to her friend anytime she wanted. It was a very special day for the 3 year old and her new moving phone.
+
+Prediction:
+## # In struction : Contin ue the story : " There was aph one on the floor . I th ad been there for along time and it was not doing anything . Sud den ly , it began to move ! It started to sh ake and mov ear ound really quickly . The phone was very al ert . It kept on moving and sh aking , even though nob ody was telling it to move . It kept ongoing ! Then , something very special happened . The phones topped moving and started speaking a friendly voice . It was a friendly voices aying ," H ello ! Is any body there ?" ..." ## # Resp onse : This iss o easy going ! Every where the voice was gone , everyone had fun . All of thes ames pot sh one today . The little boy wanted to play with him too , but instead he had an idea ." Th ank you !" The little boy looked at the voice and said ," O K , can be friends ? ". He went back home with his mom and dad in h ish ome . Hel ov ed playing outside .

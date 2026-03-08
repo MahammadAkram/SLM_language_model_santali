@@ -1,0 +1,15 @@
+
+========================================
+Tokenizer Coverage Evaluation Report
+========================================
+Total words in test corpus: 8144975
+Total tokens generated: 8961731
+----------------------------------------
+Out-of-Vocabulary (OOV) Rate: 0.00% (0/8144975)
+Subword Percentage: 7.24% (589661/8144975)
+----------------------------------------
+Average Tokens per Word: 1.10
+Average Token Length (chars): 4.29
+Compression Ratio (Original Chars / Tokens): 4.29
+========================================
+Evaluation complete.
